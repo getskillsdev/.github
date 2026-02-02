@@ -4,6 +4,12 @@ An index of Claude Code skills and plugins from public GitHub repositories.
 
 We publish [Skills Weekly](https://skillsweekly.com), a weekly newsletter covering the hottest plugins and industry news.
 
+## Removal requests
+
+Repo owners can request removal from the index at any time:
+
+[Open a takedown request](https://github.com/getskillsdev/takedown-requests/issues/new?template=takedown-request.yml)
+
 ## What we index
 
 We index skill metadata (name, description, tags) from public repos with permissive open-source licenses. We're an index, not the source — every skill links back to its original repository.
@@ -15,9 +21,3 @@ We index skill metadata (name, description, tags) from public repos with permiss
 ## Not affiliated with Anthropic
 
 GetSkills.dev is an independent project. Not affiliated with, endorsed by, or sponsored by Anthropic.
-
-## Removal requests
-
-Repo owners can request removal from the index at any time:
-
-[Open a takedown request](https://github.com/getskillsdev/takedown-requests/issues/new?template=takedown-request.yml)
